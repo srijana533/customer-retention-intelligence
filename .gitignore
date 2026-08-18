@@ -1,5 +1,29 @@
+# Python bytecode & cache
 __pycache__/
-.ipynb_checkpoints/
-.DS_Store
-.env
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Environments
 venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating System & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/

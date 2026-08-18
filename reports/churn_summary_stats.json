@@ -1,0 +1,10 @@
+{
+    "total_customers": 7043,
+    "total_churned": 1869,
+    "churn_rate_pct": 26.54,
+    "total_monthly_revenue": 456116.6,
+    "avg_monthly_charges": 64.76,
+    "avg_tenure_months": 32.4,
+    "top_churn_contract": "Month-to-month",
+    "top_churn_internet": "Fiber optic"
+}
